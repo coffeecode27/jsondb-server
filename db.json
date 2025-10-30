@@ -1,0 +1,52 @@
+{
+  "patients": [
+    {
+      "id": "7874c9cf-5141-45b1-b9b2-a800e178c32f",
+      "nik": "7876786887888988",
+      "name": "Siti Aisyah",
+      "gender": "female",
+      "dob": "2011-02-07",
+      "mrn": "RM00001",
+      "ihs": null,
+      "ihsStatus": "UNKNOWN",
+      "ihsSyncedAt": null,
+      "lastError": null
+    },
+    {
+      "id": "2eef46f0-b556-4733-9f2e-7ef256c620d1",
+      "nik": "1111676567678765",
+      "name": "Mia Khalifa",
+      "gender": "female",
+      "dob": "2009-01-07",
+      "mrn": "RM00002",
+      "ihs": null,
+      "ihsStatus": "UNKNOWN",
+      "ihsSyncedAt": null,
+      "lastError": null
+    },
+    {
+      "id": "603d2ba4-1743-4488-9b3d-2400a761d8e9",
+      "nik": "1111234536758987",
+      "name": "Perot",
+      "gender": "male",
+      "dob": "2000-02-08",
+      "mrn": "RM00003",
+      "ihs": null,
+      "ihsStatus": "UNKNOWN",
+      "ihsSyncedAt": null,
+      "lastError": null
+    },
+    {
+      "id": "8592bb81-6466-438b-86d5-23ede5ebdc2d",
+      "nik": "1111234536758987",
+      "name": "Alex",
+      "gender": "male",
+      "dob": "2025-10-14",
+      "mrn": "RM00004",
+      "ihs": null,
+      "ihsStatus": "UNKNOWN",
+      "ihsSyncedAt": null,
+      "lastError": null
+    }
+  ]
+}
